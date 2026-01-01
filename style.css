@@ -1,0 +1,628 @@
+/* =================
+common-css
+=====================*/
+
+
+*{
+    margin: 0px;
+    padding: 0px;
+    text-transform: capitalize;
+}
+
+.container{
+    width: 1240px;
+    margin: 0 auto;
+}
+ul{
+    list-style: none;
+}
+
+li{
+    list-style: none;
+}
+a{
+    text-decoration: none;
+}
+
+.box{
+    width: 1240px;
+    display: flex;
+}
+
+
+/* =================
+common-css
+=====================*/
+
+/* =================
+nav-part-start
+===================*/
+.n-h-part{
+    background-image: url(./image/backgraund.jpg);
+    background-size: cover;
+    animation: tow 12s infinite;
+}
+
+
+
+nav .box .nav-content{
+    width: 1240px;
+    display: flex;
+    align-items: center;
+}
+
+nav .box .nav-content .logo-part{
+    margin-right: 350px;
+}
+nav .box .nav-content .logo-part .logo-img{
+    width: 80px;
+    height:80px ;
+}
+nav .box .nav-content .logo-part .logo-img img{
+    width: 100%;
+    height: 100%;
+}
+nav .box .nav-content .menu-part ul{
+display: flex;
+column-gap: 30px;
+margin-right: 40px;
+}
+nav .box .nav-content .menu-part ul li a{
+    color: #fff;
+    font-size: 14px;
+    font-weight: 700;
+    font-family: "Poppins", sans-serif;
+    position: relative;
+}
+
+nav .box .nav-content .menu-part ul li a::after{
+    width: 0%;
+    height: 2px;
+    background: white;
+    position: absolute;
+    bottom: -2px;
+    left: 0;
+    content: "";
+    transition: .3s;
+}
+
+nav .box .nav-content .menu-part ul li a:hover::after{
+    width:100%;
+}
+
+nav .box .nav-content .button-part a{
+    background: white;
+    padding: 10px 30px;
+    display: inline-block;
+ 
+}
+nav .box .nav-content .button-part a p{
+          color: black;
+       font-size: 16px;
+    font-weight: 500;
+    font-family: "Poppins", sans-serif;
+        position: relative;
+        
+}
+
+nav .box .nav-content .button-part a p::after{
+    width: 0%;
+    height: 2px;
+    background: black;
+    position: absolute;
+    bottom: -2px;
+    left: 0;
+    content: "";
+    transition: .3s;
+}
+nav .box .nav-content .button-part a p:hover::after{
+    width: 100%;
+}
+
+nav .box .nav-content .button-part a p span{
+      color: black;
+       font-size: 14px;
+    font-weight: 500;
+    font-family: "Poppins", sans-serif;
+}
+
+/* =================
+nav-part-end
+===================*/
+
+
+/* ======================
+banner-part-start
+========================*/
+.banner-part .box .banner-content{
+    width: 1240px;
+    display: flex;
+    align-items: center;
+}
+.banner-part .box .banner-content .left-part{
+    width: 50%;
+   
+}
+
+.banner-part .box .banner-content .left-part h1{
+    font-size: 148px;
+    font-weight: 600;
+    font-family: "Poppins", sans-serif;
+    color: #fff;
+   padding-top: 100px;
+}
+.banner-part .box .banner-content .left-part .banner-text p{
+    font-size: 19px;
+    font-weight: 500;
+      font-family: "Poppins", sans-serif;
+      color: white;
+     width: 450px;
+     padding-bottom: 50px;
+}
+
+.banner-part .box .banner-content .left-part a{
+    background: white;
+    padding: 10px 30px;
+    display: inline-block;
+   margin-bottom: 80px;
+ 
+}
+.banner-part .box .banner-content .left-part a p{
+          color: black;
+       font-size: 16px;
+    font-weight: 500;
+    font-family: "Poppins", sans-serif;
+        position: relative;
+        
+}
+
+.banner-part .box .banner-content .left-part a p::after{
+    width: 0%;
+    height: 2px;
+    background: black;
+    position: absolute;
+    bottom: -2px;
+    left: 0;
+    content: "";
+    transition: .3s;
+}
+.banner-part .box .banner-content .left-part a p:hover::after{
+    width: 100%;
+}
+
+.banner-part .box .banner-content .right-part{
+    width: 50%;
+    height: 580px;
+}
+
+.banner-part .box .banner-content .right-part .banner-image{
+    width: 700px;
+height: 700px;
+
+}
+
+.banner-part .box .banner-content .right-part .banner-image img{
+width: 100%;
+height: 100%;
+}
+
+/* ======================
+banner-part-end
+========================*/
+
+/* ==================
+text-part-start
+==================== */
+.text-part{
+    padding-top: 100px;
+       background-color: rgba(240, 236, 236, 0.856);
+}
+
+.text-part .box .text-content{
+    width: 1240px;
+   display: flex;
+}
+.text-part .box .text-content .left-part{
+    width: 50%;
+
+}
+.text-part .box .text-content .left-part p{
+    font-size: 14px;
+    font-weight: 400;
+    font-family: "Poppins", sans-serif;
+}
+.text-part .box .text-content .left-part h2{
+font-size: 40px;
+font-weight: 600;
+ font-family: "Poppins", sans-serif;
+ width: 600px;
+}
+.text-part .box .text-content .left-part h2 span{
+    color: #bbb;
+}
+
+
+
+.text-part .box .text-content .right-part{
+    width: 50%;
+    
+}
+
+.text-part .box .text-content .right-part p{
+font-size: 14px;
+font-weight: 400;
+ font-family: "Poppins", sans-serif;
+padding-left: 400px;
+padding-top: 60px;
+
+}
+
+/* ==================
+text-part-end
+==================== */
+
+
+/* ========================
+product-part-start
+=========================== */
+.product-part {
+  padding-top: 100px;
+    background-color: rgba(240, 236, 236, 0.856);
+}
+
+.product-part .box .product-content .cards {
+    display: flex;
+    column-gap: 40px;
+    padding-bottom: 80px;
+}
+
+
+.product-part .box .product-content .cards .card{
+    width: 271px;
+    height: 370px;
+
+}
+.product-part .box .product-content .cards .card .card-image{
+    width: 271px;
+    height: 302px;
+          position: relative;
+          cursor: pointer;
+      
+}
+.product-part .box .product-content .cards .card .card-image img{
+    width: 100%;
+    height: 100%;
+position: absolute;
+left: 0;
+bottom: 0;
+transition: .4s;
+}
+
+.product-part .box .product-content .cards .card:hover .card-image img{
+    left: 0;
+    bottom: 20px;
+}
+
+.product-part .box .product-content .cards .card .card-text h4{
+font-size: 18px;
+font-weight: 400;
+font-family: "Poppins", sans-serif;
+padding-top: 20px;
+cursor: pointer;
+}
+.product-part .box .product-content .cards .card .card-text p{
+font-size: 17px;
+font-weight: 400;
+font-family: "Poppins", sans-serif;
+color: #545454;
+cursor: pointer;
+}
+
+
+.product-part .box .product-content .cards-2{
+    display: flex;
+    column-gap: 40px;
+    padding-bottom: 100px;
+} 
+
+.product-part .box .product-content .cards-2 .card{
+    width: 271px;
+    height: 370px;
+
+}
+
+.product-part .box .product-content .cards-2 .card .card-image{
+    width: 271px;
+    height: 302px;
+          position: relative;
+          cursor: pointer;
+      
+}
+
+.product-part .box .product-content .cards-2 .card .card-image img{
+    width: 100%;
+    height: 100%;
+position: absolute;
+left: 0;
+bottom: 0;
+transition: .4s;
+}
+
+.product-part .box .product-content .cards-2 .card:hover .card-image img{
+    left: 0;
+    bottom: 20px;
+}
+
+.product-part .box .product-content .cards-2 .card .card-text h4{
+font-size: 18px;
+font-weight: 400;
+font-family: "Poppins", sans-serif;
+padding-top: 20px;
+cursor: pointer;
+}
+
+.product-part .box .product-content .cards-2 .card .card-text p{
+font-size: 17px;
+font-weight: 400;
+font-family: "Poppins", sans-serif;
+color: #545454;
+cursor: pointer;
+}
+
+.product-part .box .product-content  .view{
+    display: flex;
+    justify-content: center;
+    width: 1240px;
+    padding-bottom: 100px;
+}
+
+.product-part .box .product-content  .view .view-content{
+    width: 200px;
+    height: 90px;
+}
+
+.product-part .box .product-content  .view .view-content h1{
+    font-size: 20px;
+    font-weight: 600;
+    font-family: "Poppins", sans-serif;
+    text-align: center;
+}
+
+.product-part .box .product-content  .view .view-content  .icon{
+    width: 50px;
+    height: 50px;
+    margin: 0 auto;
+}
+.product-part .box .product-content  .view .view-content  .icon img{
+    width: 100%;
+    height: 100%;
+    cursor: pointer;
+}
+
+/* ========================
+product-part-end
+=========================== */
+
+
+/*=========================
+ fashion-part-start
+ ====================== */
+ .fashion-part{
+    padding-top: 90px;
+    background-image: url(./image/backgraund-2.jpg);
+    background-size: cover;
+ }
+ .fashion-part .box .fashion-content .fashion-heading{
+    width: 1240px;
+ }
+
+
+ .fashion-part .box .fashion-content .fashion-heading h1{
+    font-size: 90px;
+    font-weight: 600px;
+    color: #fff;
+    text-align: center;
+        font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+
+    }
+
+ .fashion-part .box .fashion-content .fashion-heading p{
+    font-size: 20px;
+    font-weight: 500;
+    font-family: "Poppins", sans-serif;
+    color: #fff;
+    width: 650px;
+    text-align: center;
+    margin: 0 auto;
+    padding-top: 15px;
+    padding-bottom: 50px;
+
+ } 
+ .fashion-part .box .fashion-content .cards{
+    display: flex;
+    column-gap: 13.33333333333333px;
+    padding-bottom: 13.33px;
+    
+ }
+ .fashion-part .box .fashion-content .cards .card{
+    width: 400px;
+    
+    background: rgba(54, 184, 136, 0.267);
+    border-radius: 25px;
+ }
+
+  .fashion-part .box .fashion-content .cards .card .f-c-text{
+    width: 400px;
+  }
+
+  .fashion-part .box .fashion-content .cards .card .f-c-text h2{
+    font-size: 20px;
+    font-weight: 500;
+    font-family: "Poppins", sans-serif;
+    color: #fff;
+    padding: 40px 0px 15px 30px;
+    
+  }
+
+.fashion-part .box .fashion-content .cards .card .f-c-text p{
+    font-size: 14px;
+    font-weight: 500;
+font-family: "Poppins", sans-serif;
+color: #fff;
+width: 320px;
+padding: 0px 0px 60px 30px;
+}
+.fashion-part .box .fashion-content .cards .card .f-c-image{
+    width: 300px;
+    height: 190px;
+  margin: 0 auto;
+  padding-bottom:30px;
+  cursor: pointer;
+}
+.fashion-part .box .fashion-content .cards .card .f-c-image img{
+    width: 100%;
+    height: 100%;
+}
+
+
+
+
+ .fashion-part .box .fashion-content .cards-2{
+    display: flex;
+    column-gap: 13.33333333333333px;
+    padding-bottom: 150px;
+    
+ }
+
+  .fashion-part .box .fashion-content .cards-2 .card{
+    width: 400px;
+    background: rgba(54, 184, 136, 0.267);
+    border-radius: 25px;
+ }
+
+   .fashion-part .box .fashion-content .cards-2 .card .f-c-text{
+    width: 400px;
+  }
+
+
+  .fashion-part .box .fashion-content .cards-2 .card .f-c-text h2{
+    font-size: 20px;
+    font-weight: 500;
+    font-family: "Poppins", sans-serif;
+    color: #fff;
+    padding: 40px 0px 15px 30px;
+  }
+
+
+.fashion-part .box .fashion-content .cards-2 .card .f-c-text p{
+    font-size: 14px;
+    font-weight: 500;
+font-family: "Poppins", sans-serif;
+color: #fff;
+width: 320px;
+padding: 0px 0px 60px 30px;
+}
+
+.fashion-part .box .fashion-content .cards-2 .card .f-c-image{
+    width: 300px;
+    height: 190px;
+  margin: 0 auto;
+  padding-bottom:30px;
+  cursor: pointer;
+}
+
+.fashion-part .box .fashion-content .cards-2 .card .f-c-image img{
+    width: 100%;
+    height: 100%;
+}
+ /*=========================
+ fashion-part-end
+ ====================== */
+
+
+ /* ========================
+ footer-part-start
+ =======================*/
+.footer-part {
+    margin-top: 200px;
+}
+
+ .footer-part .box .footer-content{
+    width: 1240px;
+}
+
+
+ .footer-part .box .footer-content h1{
+font-size: 32px;
+font-weight: 500;
+color: #272727;
+font-family: 'DM SANS', sans-serif;
+width: 350px;
+text-align: center;
+margin: 0 auto;
+margin-bottom: 50px;
+
+}
+.footer-part .box .footer-content .f-b{
+    width: 1240px;
+   display: flex;
+   justify-content: center;
+margin-bottom: 100px;
+}
+
+.footer-part .box .footer-content .f-b a{
+    background: black;
+    padding: 10px 30px;
+    display: inline-block;
+}
+
+.footer-part .box .footer-content .f-b a p{
+          color: white;
+       font-size: 16px;
+    font-weight: 500;
+    font-family: "Poppins", sans-serif;
+        position: relative;
+        
+}
+
+.footer-part .box .footer-content .f-b a p::after{
+    width: 0%;
+    height: 2px;
+    background: white;
+    position: absolute;
+    bottom: -2px;
+    left: 0;
+    content: "";
+    transition: .3s;
+}
+
+.footer-part .box .footer-content .f-b a p:hover::after{
+    width: 100%;
+}
+.footer-part .box .footer-content .f-ul {
+    display: flex;
+  justify-content: center;
+  padding-bottom: 50px;
+}
+
+.footer-part .box .footer-content .f-ul ul{
+    display: flex;
+    column-gap: 25px;
+}
+
+.footer-part .box .footer-content .f-ul ul li a{
+    font-size: 12px;
+    font-weight: 400;
+    color: #707070;
+    font-family: "Poppins", sans-serif;
+    transition: .3s;
+}
+
+.footer-part .box .footer-content .f-ul ul li a:hover{
+    color: black;
+    
+    font-weight: 600 ;
+}
+  /* ========================
+ footer-part-end
+ =======================*/
